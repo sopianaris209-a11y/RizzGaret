@@ -1,2 +1,1 @@
-# RizzGaret
-RizzGaret-Bug Hunter 
+Buka folder ini dengan Android Studio. Build > Build APK(s). Memerlukan Android SDK dan koneksi awal untuk mengunduh Android Gradle Plugin jika belum tersedia.\n
